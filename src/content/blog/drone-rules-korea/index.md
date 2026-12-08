@@ -306,7 +306,7 @@ be.**
 
 > **Holding a drone and a plan, and stuck at a Korean form?** Send us the
 > screen on [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) — or
-> [WhatsApp](https://wa.me/821075191282) — and we will tell you what it is
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) — and we will tell you what it is
 > asking and what your options are. We will also tell you plainly when the
 > answer is that you should not fly, which is often. **The first answer is
 > free**, and we take no commission from anybody.

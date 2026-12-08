@@ -199,7 +199,7 @@ you'll know it's a valve.
 ## Get it sorted
 
 > **Hot water misbehaving, or a code on the panel you can't read?**
-> Message us on [WhatsApp](https://wa.me/821075191282) with a photo of the
+> Message us on [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) with a photo of the
 > controller and the plate on the boiler — we'll tell you what it's likely
 > to be and what it should cost. Asking costs nothing — you pay only for
 > the work you book.

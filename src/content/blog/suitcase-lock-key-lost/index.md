@@ -194,7 +194,7 @@ should get the shopping link and the walk.** That is the whole policy.
 
 > **Stuck on something and not sure whether it needs a professional at all?**
 > Send us a photo on [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) — or
-> [WhatsApp](https://wa.me/821075191282) — and we will tell you honestly which
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) — and we will tell you honestly which
 > of the three it is: **something you can do yourself, something a shop can do
 > for ₩20,000, or something that genuinely needs a call-out.** Asking costs
 > nothing, and sometimes the answer is that you do not need us.

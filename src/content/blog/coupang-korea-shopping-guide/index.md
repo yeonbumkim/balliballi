@@ -22,7 +22,7 @@ locals never see. Here's how far you can get, and what to do when you can't.
 > problem. **If your hotel concierge or Airbnb host is okay with receiving a
 > package, we can get anything on Coupang delivered straight to where you're
 > staying** — usually by the next morning. Message us on
-> [WhatsApp](https://wa.me/821075191282) with the item and your address, and
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) with the item and your address, and
 > skip this entire article. (Details at the bottom for everyone else.)
 
 ## Try this first
@@ -205,7 +205,7 @@ you were never given (see our
 ## Get it sorted
 
 > **Need something but can't get past the sign-up?** Message us on
-> [WhatsApp](https://wa.me/821075191282) with what you need — we'll find it
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) with what you need — we'll find it
 > (online or in a store), quote you one fixed price, and get it to your door.
 > Asking costs nothing — you pay only for the work you book.
 

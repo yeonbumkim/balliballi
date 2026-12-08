@@ -302,7 +302,7 @@ notice taped in the lift about the cold snap, the office desk with no
 English, and the call to the right trade when something does break.
 
 > **Stuck on one of them?** Send us a photo on
-> [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) — or [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29) if
+> [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) — or [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) if
 > that is easier — the panel, the notice, the thing that stopped working. We'll tell you what it says, whose
 > job it is and what it should cost, in English.
 

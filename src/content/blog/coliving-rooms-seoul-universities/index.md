@@ -201,7 +201,7 @@ move in.
 
 > ### 💬 Two ways to reach us
 >
-> - **[WhatsApp](https://wa.me/821075191282)** — fastest, in English
+> - **[WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.)** — fastest, in English
 > - **[KakaoTalk open chat](https://open.kakao.com/o/glCt6lMh)** — if
 >   you're already in Korea and on Kakao
 >
@@ -234,7 +234,7 @@ Things we'd rather you knew before you ask than after you arrive:
 ## Get it sorted
 
 > **Looking for a room near Kyung Hee, HUFS or Korea University?**
-> Message us on [WhatsApp](https://wa.me/821075191282) or
+> Message us on [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) or
 > [KakaoTalk](https://open.kakao.com/o/glCt6lMh) — tell us the campus and
 > the month, and we'll tell you what's available. In English. Asking costs
 > nothing — you pay only for the work you book.

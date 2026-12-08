@@ -91,7 +91,7 @@ Guide ranges for the usual work are on the [locksmith page](/locksmith), and the
 beside them shows what individual jobs actually came to.
 
 > **Stuck outside a room right now?** Send us a photo of the handle on
-> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%27m%20locked%20out%20of%20a%20room.%0A%0A-%20Name%3A%0A-%20District%3A%0A-%20Is%20there%20a%20small%20hole%20or%20slot%20in%20the%20handle%3F%3A%0A-%20Can%20you%20prove%20you%20live%20there%3F%3A)
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%27m%20locked%20out%20of%20a%20room.%0A%0A-%20Name%3A%0A-%20District%3A%0A-%20Is%20there%20a%20small%20hole%20or%20slot%20in%20the%20handle%3F%3A%0A-%20Can%20you%20prove%20you%20live%20there%3F%3A%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.)
 > — if it has a pinhole we will tell you how to open it yourself and charge you
 > nothing. If it doesn't, we come back with one price and a time, in English, before
 > anyone is sent.

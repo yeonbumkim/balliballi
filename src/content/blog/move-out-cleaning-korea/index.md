@@ -186,7 +186,7 @@ which items are wear and which are damage, and put anything agreed in
 writing rather than in a doorway.
 
 > **Not sure whether a deduction is fair?** Send us the photos and what
-> you have been told on [WhatsApp](https://wa.me/821075191282) — we'll
+> you have been told on [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) — we'll
 > read the Korean, tell you what is normal, and put your side of it back
 > in Korean if you want us to. Asking costs nothing.
 

@@ -309,7 +309,7 @@ So the case for a tutor is a narrow one:
 >
 > Both teachers, and what each is best for, are on our
 > **[Korean lessons page](/korean-lessons)**. Or message us on
-> [WhatsApp](https://wa.me/821075191282) or
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) or
 > [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) — first answer is
 > free.
 
@@ -350,7 +350,7 @@ documents, application windows close months ahead of the term, and
 the popular slots go to whoever could read the announcement.
 
 > **Not sure which of these fits you?** Message us on
-> [WhatsApp](https://wa.me/821075191282) with your level, your
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) with your level, your
 > schedule and what you are aiming at — our
 > [anything-else concierge service](/etc) will tell you honestly
 > which route makes sense, including when that route is a free

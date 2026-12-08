@@ -342,7 +342,7 @@ cancellation charge if you leave after twelve months.
 > do not recognise.
 >
 > **If that turns out to be hard, ask us instead.** Message us on
-> [WhatsApp](https://wa.me/821075191282) or
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) or
 > [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) — with your address and
 > how long your lease runs if you have them, and without them if you do
 > not. Asking costs nothing.
@@ -370,7 +370,7 @@ stuck in one of four places: the line keeps office hours you are also
 working, the verification wall stops you before you get a price, the
 address turns out to be complicated, or the quote does not match what
 you were told. Message us on
-[WhatsApp](https://wa.me/821075191282) or
+[WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) or
 [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) and we take it from there
 in Korean — through our [concierge service](/etc), which you pay for and
 nobody else does.

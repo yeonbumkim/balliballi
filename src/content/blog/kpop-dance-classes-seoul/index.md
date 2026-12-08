@@ -137,7 +137,7 @@ Four places this goes wrong for foreigners, and none of them is the dancing.
 > **Want one near you rather than near the tourists?** Tell us your
 > neighbourhood and the evenings you are free on
 > [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) or
-> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%27d%20like%20help%20finding%20a%20dance%20class.%0A%0A-%20Name%3A%0A-%20Neighbourhood%20or%20station%3A%0A-%20Evenings%20I%27m%20free%3A%0A-%20Beginner%20or%20experienced%3A%0A-%20One%20class%20or%20monthly%3A)
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%27d%20like%20help%20finding%20a%20dance%20class.%0A%0A-%20Name%3A%0A-%20Neighbourhood%20or%20station%3A%0A-%20Evenings%20I%27m%20free%3A%0A-%20Beginner%20or%20experienced%3A%0A-%20One%20class%20or%20monthly%3A%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.)
 > — we will find what is actually near you and tell you what it costs.
 
 ## Can a foreigner join a Korean dance class?

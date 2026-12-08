@@ -157,7 +157,7 @@ class before it sells out, book the courts, translate the gym contract
 ## Get it sorted
 
 > **Want in — pool class, court time, or a gym that won't burn you?**
-> Message us on [WhatsApp](https://wa.me/821075191282) with what you're
+> Message us on [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) with what you're
 > after and your neighborhood — we'll find it, register you, and check
 > the fine print in Korean. Asking costs nothing — you pay only for the work you book.
 

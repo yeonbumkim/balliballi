@@ -212,7 +212,7 @@ meaningfully more.
 > landing 1 a.m." — and we'll tell you roughly what the meter should
 > read, and what it should *not*.**
 >
-> [Message us on WhatsApp](https://wa.me/821075191282). If you've
+> [Message us on WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.). If you've
 > already taken the ride and the number felt wrong, send us the
 > receipt and we'll read it. **Free — this one is just so nobody
 > gets fleeced.**
@@ -325,7 +325,7 @@ in Korean so you can show a driver.
 ## Get it sorted
 
 > **Not sure which one to use, or stuck at a machine?** Message us
-> on [WhatsApp](https://wa.me/821075191282) — tell us where you're
+> on [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) — tell us where you're
 > going and we'll give you the route in English, and book it if it
 > needs Korean. Asking costs nothing — you pay only for the work you book.
 

@@ -129,7 +129,7 @@ and whether you can join.
 
 > **Seen something you want to try?** Send us the link, the shop window photo
 > or just the sport on [KakaoTalk](https://pf.kakao.com/_RJxhSX/chat) or
-> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%27d%20like%20help%20finding%20a%20class.%0A%0A-%20Name%3A%0A-%20What%20I%20want%20to%20learn%3A%0A-%20Where%20I%20am%20%28district%2Fstation%29%3A%0A-%20When%20I%27m%20free%3A%0A-%20For%20a%20child%3F%20Age%20and%20Korean%20level%3A) — we'll find out whether you can join, what it costs and
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%27d%20like%20help%20finding%20a%20class.%0A%0A-%20Name%3A%0A-%20What%20I%20want%20to%20learn%3A%0A-%20Where%20I%20am%20%28district%2Fstation%29%3A%0A-%20When%20I%27m%20free%3A%0A-%20For%20a%20child%3F%20Age%20and%20Korean%20level%3A%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) — we'll find out whether you can join, what it costs and
 > whether there's a trial. Asking costs nothing.
 
 ## What it costs

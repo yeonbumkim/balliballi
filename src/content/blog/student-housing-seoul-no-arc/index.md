@@ -43,7 +43,7 @@ students use every intake.
 > short notice. As of **30 August 2026 all three of our houses are
 > full**, and the next rooms are **two singles from 24 December
 > 2026**. If you are looking, ask us on
-> [WhatsApp](https://wa.me/821075191282) or in our
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) or in our
 > [KakaoTalk open chat](https://open.kakao.com/o/glCt6lMh) and we
 > will tell you plainly what is actually available — including when
 > the answer is nothing right now. Everything else in this article
@@ -182,7 +182,7 @@ the answer for a student-sized load.
 
 > **Semester's coming and the housing hunt is stuck?** Send us
 > your budget, university, and dates on
-> [WhatsApp](https://wa.me/821075191282) — if one of our own
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) — if one of our own
 > rooms fits, we'll show it to you; either way we'll tell you
 > which door fits your budget and help with the Korean side.
 > Asking costs nothing — you pay only for the work you book.

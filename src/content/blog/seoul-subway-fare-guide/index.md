@@ -115,7 +115,7 @@ For the metropolitan, Gyeonggi express and Incheon express buses, the free
 transfer distance runs to 30 km rather than 10 km before surcharges start.
 
 > **Stuck on the Korean part?** Message us on
-> [WhatsApp](https://wa.me/821075191282) — we'll work out the route, the fare
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) — we'll work out the route, the fare
 > and which exit you actually want, in English. Asking costs nothing — you pay only for the work you book.
 
 ## The 6:30am discount nobody mentions

@@ -129,7 +129,7 @@ getting your deposit back at all. Fix it now rather than at renewal time.
 
 > **Not sure your address report actually landed?** Send us a photo of your alien
 > registration card and your lease on
-> [WhatsApp](https://wa.me/821075191282) — we'll read them in English, tell you what
+> [WhatsApp](https://wa.me/821075191282?text=Hi%20Balli%20Balli%21%20I%20need%20help.%0A%0A-%20Name%3A%0A-%20Phone%3A%0A-%20Address%3A%0A-%20What%27s%20the%20problem%3A%0A%0A%28Photos%20help%20a%20lot%21%29%0A%0A%5BConsent%5D%20I%20agree%20my%20name%2C%20phone%20and%20address%20may%20be%20passed%20to%20the%20provider%20assigned%20to%20this%20job%2C%20so%20they%20can%20quote%20and%20do%20the%20work.%20Delete%20this%20line%20if%20you%20do%20not%20agree.) — we'll read them in English, tell you what
 > is on file, what is missing, and exactly what to ask for at the counter. We handle
 > the Korean side by phone and in writing; we are not lawyers, and for a dispute the
 > free legal aid line at 132 is the right call. Asking costs nothing.
