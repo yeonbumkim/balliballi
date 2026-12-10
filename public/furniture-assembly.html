@@ -138,6 +138,12 @@
     h2{font-size:clamp(24px,3.4vw,36px);line-height:1.2;font-weight:800;letter-spacing:-.01em}
     h3{font-size:19px;font-weight:700}
     .muted{color:var(--muted)}
+    .gal{columns:4;column-gap:14px;margin-top:28px}
+    .gal figure{break-inside:avoid;margin:0 0 18px;width:100%}
+    .gal img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border);display:block;background:var(--bg-soft)}
+    .gal figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.45}
+    @media(max-width:860px){.gal{columns:2;column-gap:12px}}
+    @media(max-width:460px){.gal{columns:1}}
     section{padding:72px 0}
     @media(max-width:640px){section{padding:52px 0}}
 
@@ -409,6 +415,54 @@
           involving the electrical consumer unit. Those are licensed trades — we arrange
           <a href="/plumbing">a plumber</a> for the first, and will say so rather than send an assembler.
         </p>
+      </div>
+    </section>
+
+
+    <!-- ===================== Gallery ===================== -->
+    <section id="work">
+      <div class="container">
+        <p class="eyebrow">Recent work</p>
+        <h2>What it looks like when it is done</h2>
+        <p class="muted" style="margin:12px 0 0;max-width:660px">
+          All our own jobs, photographed on the day. Flat-pack, Korean brands and secondhand all
+          end up looking the same once they are built properly &mdash; square, level, and with the
+          drawers actually closing.
+        </p>
+        <div class="gal">
+          <figure>
+            <img src="/img/furniture-assembly/room-bed-desk-chair.webp" alt="A single room with a bed, a white desk with a lamp and an office chair" width="1000" height="750" loading="lazy" decoding="async">
+            <figcaption>A whole room: bed, desk, chair and drawers</figcaption>
+          </figure>
+          <figure>
+            <img src="/img/furniture-assembly/platform-bed-frame.webp" alt="A low wooden platform bed frame with a storage drawer, against a dark wall" width="563" height="1000" loading="lazy" decoding="async">
+            <figcaption>Platform bed with a drawer in the base</figcaption>
+          </figure>
+          <figure>
+            <img src="/img/furniture-assembly/chest-of-drawers-open.webp" alt="A white chest of drawers with two drawers pulled open, on a wood floor" width="563" height="1000" loading="lazy" decoding="async">
+            <figcaption>Drawers get checked open before we leave</figcaption>
+          </figure>
+          <figure>
+            <img src="/img/furniture-assembly/tall-drawer-unit.webp" alt="A tall narrow five-drawer metal unit standing on a wood floor" width="563" height="1000" loading="lazy" decoding="async">
+            <figcaption>Narrow five-drawer unit, fully built</figcaption>
+          </figure>
+          <figure>
+            <img src="/img/furniture-assembly/bedside-cabinet.webp" alt="A bedside cabinet with a pale wood top and white drawers, a small plant on top" width="563" height="1000" loading="lazy" decoding="async">
+            <figcaption>Bedside cabinet, levelled against the bed</figcaption>
+          </figure>
+          <figure>
+            <img src="/img/furniture-assembly/kitchen-storage-cubes.webp" alt="White cube storage units holding a microwave, a kettle and an air fryer" width="750" height="1000" loading="lazy" decoding="async">
+            <figcaption>Kitchen cube storage, stacked and squared</figcaption>
+          </figure>
+          <figure>
+            <img src="/img/furniture-assembly/room-desk-and-bed.webp" alt="A bright room with a wooden desk, an office chair and a single bed by the window" width="750" height="1000" loading="lazy" decoding="async">
+            <figcaption>Desk, chair and bed in one visit</figcaption>
+          </figure>
+          <figure>
+            <img src="/img/furniture-assembly/units-assembled-on-site.webp" alt="Three assembled cabinets with pale wood tops standing together on a light floor" width="750" height="1000" loading="lazy" decoding="async">
+            <figcaption>Three units from one delivery, same afternoon</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
