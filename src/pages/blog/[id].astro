@@ -44,10 +44,31 @@ const jsonLd = {
     logo: { '@type': 'ImageObject', url: 'https://balliballi.com/favicon.svg' },
   },
 };
+
+// 카테고리가 없는 글은 Home > Blog > 제목 3단으로 떨어진다.
+const trail = [
+  { name: 'Home', item: 'https://balliballi.com/' },
+  { name: 'Blog', item: 'https://balliballi.com/blog/' },
+  ...(category
+    ? [{ name: CATEGORY_LABELS[category], item: `https://balliballi.com/blog/category/${category}/` }]
+    : []),
+  { name: title, item: canonicalURL },
+];
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: trail.map((t, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: t.name,
+    item: t.item,
+  })),
+};
 ---
 
 <Base title={title} description={description} ogImage={ogImage} noindex={post.data.noindex}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
   <article>
     <header class="post-head">
       <div class="meta">
