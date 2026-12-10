@@ -25,6 +25,7 @@ export const SERVICE_PAGES = {
   cleaning: { href: '/cleaning', label: 'cleaning service booked in English' },
   moving: { href: '/moving', label: 'moving help arranged in English' },
   'korean-lessons': { href: '/korean-lessons', label: 'Korean lessons arranged in English' },
+  'furniture-assembly': { href: '/furniture-assembly', label: 'furniture assembly arranged in English' },
   etc: { href: '/etc', label: 'anything-else concierge service' },
 } as const;
 
