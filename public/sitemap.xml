@@ -185,6 +185,12 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://balliballi.com/blog/furnishing-empty-korean-flat/</loc>
+    <lastmod>2026-12-10T12:30:00+09:00</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://balliballi.com/blog/gangnam-move-in-clean-chuseok/</loc>
     <lastmod>2026-09-30T15:29:00+09:00</lastmod>
     <priority>0.7</priority>
@@ -696,7 +702,7 @@
   </url>
   <url>
     <loc>https://balliballi.com/blog/category/home/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
     <changefreq>weekly</changefreq>
   </url>
